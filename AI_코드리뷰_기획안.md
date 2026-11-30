@@ -1,6 +1,6 @@
 # 이 PR 머지해도 될까?
 
-양성과정 현업 혁신활동으로 AI 코드리뷰 블로그 5편, 코드리뷰 프롬프트 공유 페이지, 사내 배포용 스킬 5개를 만든다. 동료가 블로그에서 방법을 배우고, 공유 페이지에서 상황에 맞는 프롬프트를 복사해 팀 PR에 사용한다. 반복하는 리뷰는 사내 스킬로 실행한다.
+양성과정 현업 혁신활동으로 AI 코드리뷰 블로그 5편, 코드리뷰 프롬프트 공유 페이지, 사내 배포용 스킬 4개를 만든다. 동료가 블로그에서 방법을 배우고, 공유 페이지에서 상황에 맞는 프롬프트를 복사해 팀 PR에 사용한다. 반복하는 리뷰는 사내 스킬로 실행한다.
 
 블로그에서 코드 예시가 필요할 때는 가상의 영수증 PR을 사용한다. [SHARED의 영수증 출력 실습](../SHARED/리팩토링/html_receipt_printer_python.txt)을 응용한다.
 
@@ -67,11 +67,10 @@ python3 -m http.server 8284 --bind 10.23.45.20 --directory dist
 
 ## 3. Codex·Claude Code용 사내 스킬
 
-다섯 공개 스킬의 방식을 참고해 사내판을 제작한다. 각 스킬은 실제 리뷰에 필요한 참고 문서와 절차를 담고, README에는 용도가 다른 사용 요청 세 가지를 제시한다.
+네 가지 공개 스킬의 방식을 참고해 사내판을 제작한다. 각 스킬은 실제 리뷰에 필요한 참고 문서와 절차를 담고, README에는 용도가 다른 사용 요청 세 가지를 제시한다.
 
 | 참고 스킬 | 언제 쓰나 | 사내판 사용 예시 |
 |---|---|---|
-| [`grill-me` · Matt Pocock](https://www.skills.sh/mattpocock/skills/grill-me) | PR을 올리기 전, 작성자가 설계 결정을 점검할 때 | 코드에서 알 수 없는 “알림 전송을 재시도할 때 중복 발송은 허용하나요?”를 선행 결정이 끝난 질문부터 묻고, 답변을 PR 설명과 테스트 항목으로 정리한다. |
 | [`review-walkthrough` · Trail of Bits](https://www.skills.sh/trailofbits/skills/review-walkthrough) | 파일이 여러 개인 PR에서 어디부터 읽을지 정할 때 | 요청 파싱 → 빈 파일 처리 → 회귀 테스트 순서로 diff와 확인할 점을 담은 로컬 HTML 한 장을 만든다. |
 | [`sharp-edges` · Trail of Bits](https://www.skills.sh/trailofbits/skills/sharp-edges) | 호출자가 실수하기 쉬운 API나 기본 설정을 리뷰할 때 | 기본 호출만으로 고객 연락처가 로그에 남는지 확인하고, 기본값으로 연락처를 가리는 설계를 제안한다. |
 | [`mutation-testing` · Trail of Bits](https://github.com/trailofbits/skills/tree/main/plugins/mutation-testing) | 테스트가 결함을 잡아내는지 확인할 때 | 격리된 사본에서 업로드 용량 조건을 `size <= limit`에서 `size < limit`으로 바꾼다. 테스트가 여전히 통과하면 제한과 크기가 같은 파일의 검증 여부를 확인한다. |

@@ -12,7 +12,7 @@
 
 ## 사내 스킬
 
-PR 작성 전에는 [grill-me](스킬/grill-me/README.md)로 정책을 점검하고, 리뷰를 시작할 때는 [review-walkthrough](스킬/review-walkthrough/README.md)로 읽을 순서를 잡는다. [sharp-edges](스킬/sharp-edges/README.md)는 API의 기본값을, [mutation-testing](스킬/mutation-testing/README.md)은 테스트의 검출력을 확인한다. 리뷰를 받은 뒤에는 [receiving-code-review](스킬/receiving-code-review/README.md)로 회신 근거를 정리한다. [설치와 검증 안내](스킬/README.md)
+리뷰를 시작할 때는 [review-walkthrough](스킬/review-walkthrough/README.md)로 읽을 순서를 잡는다. [sharp-edges](스킬/sharp-edges/README.md)는 API의 기본값을, [mutation-testing](스킬/mutation-testing/README.md)은 테스트의 검출력을 확인한다. 리뷰를 받은 뒤에는 [receiving-code-review](스킬/receiving-code-review/README.md)로 회신 근거를 정리한다. [설치와 검증 안내](스킬/README.md)
 
 ## 현업 적용 기록
 
