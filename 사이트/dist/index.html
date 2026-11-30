@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#182229">
+<title>코드리뷰 프롬프트 · Best Reviewer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23182229'/%3E%3Cpath d='M10 10v20m20-20v6a6 6 0 0 1-6 6H10' fill='none' stroke='%23bdf881' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+<script defer src="prompts.js"></script>
+<script defer src="lessons.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<header><div class="shell top">
+<a class="brand" href="#library"><span class="brand-icon" aria-hidden="true">⑂</span> Best Reviewer</a>
+<nav aria-label="주 메뉴"><a href="#library" id="library-nav">프롬프트</a><a href="#quiz" id="quiz-nav">퀴즈</a></nav>
+</div></header>
+<main id="main" class="shell" tabindex="-1">
+<section id="library" aria-labelledby="library-title">
+<div class="catalog-head"><h1 id="library-title">코드리뷰 프롬프트 <span id="count"></span></h1><label class="search"><span class="glass" aria-hidden="true"></span><input type="search" id="query" aria-label="프롬프트 검색" placeholder="제목, 회사, 키워드 검색"></label></div>
+<div id="filters" role="group" aria-label="프롬프트 분류"></div>
+<div id="cards" class="cards" aria-label="프롬프트 목록"><p>프롬프트를 불러오는 중입니다.</p></div>
+</section>
+<section id="quiz" hidden aria-labelledby="quiz-title">
+<div class="quiz-intro"><h1 tabindex="-1" id="quiz-title">코드리뷰 퀴즈</h1><p>레슨당 세 문제로 리뷰 판단을 연습하세요.</p></div>
+<div id="quiz-body"></div>
+</section>
+</main>
+<div id="status" role="status" class="sr"></div>
+<noscript>프롬프트와 퀴즈를 열려면 브라우저에서 자바스크립트를 켜세요.</noscript>
+</body></html>
